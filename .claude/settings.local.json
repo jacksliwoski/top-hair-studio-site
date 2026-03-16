@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /c/Users/User/Desktop/top-hair-studio-site -not -path */.git/*)"
+    ]
+  }
+}
