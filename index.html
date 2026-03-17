@@ -4,72 +4,25 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Top Hair Studio 東田造型 | Hair Salon in Seattle U-District</title>
-  <meta name="description" content="Top Hair Studio 東田造型 — Seattle's University District hair salon specializing in Asian and Korean hairstyles. Haircuts, perms, coloring & styling. Call (206) 413-5978.">
+  <meta name="description" content="Top Hair Studio 東田造型 - Seattle's University District hair salon specializing in Asian and Korean hairstyles. Haircuts, perms, coloring & styling. Call (206) 413-5978.">
   <meta name="keywords" content="hair salon Seattle, U-District hair salon, Asian hair salon Seattle, Korean hairstyles Seattle, Top Hair Studio, 東田造型, UW hair salon">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#1A1A1A">
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Top Hair Studio 東田造型">
-  <meta property="og:description" content="Seattle's U-District destination for precision cuts, expert color, and signature Asian hairstyling. Open daily 11AM–7PM.">
+  <meta property="og:description" content="Seattle's U-District destination for precision cuts, expert color, and signature Asian hairstyling. Open daily 11AM-7PM.">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="Top Hair Studio">
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <!-- Favicon -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✂️</text></svg>">
 
-  <!-- Schema.org Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "HairSalon",
-    "name": "Top Hair Studio 東田造型",
-    "telephone": "+1-206-413-5978",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "4723 University Way NE",
-      "addressLocality": "Seattle",
-      "addressRegion": "WA",
-      "postalCode": "98105",
-      "addressCountry": "US"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 47.6625,
-      "longitude": -122.3133
-    },
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-        "opens": "11:00",
-        "closes": "19:00"
-      }
-    ],
-    "priceRange": "$20-$80",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.2",
-      "reviewCount": "217"
-    },
-    "url": "",
-    "image": "",
-    "hasMap": "https://maps.google.com/?q=Top+Hair+Studio+4723+University+Way+NE+Seattle+WA+98105",
-    "paymentAccepted": "Cash, Credit Card, Debit Card, Apple Pay, Google Pay",
-    "wheelchair accessible": true
-  }
-  </script>
-
   <style>
-    /* ═══════════════════════════════════════════
-       CSS CUSTOM PROPERTIES
-       ═══════════════════════════════════════════ */
+    /* CSS CUSTOM PROPERTIES */
     :root {
       --color-black: #1A1A1A;
       --color-crimson: #C41E3A;
@@ -93,9 +46,7 @@
       --radius-lg: 20px;
     }
 
-    /* ═══════════════════════════════════════════
-       RESET & BASE
-       ═══════════════════════════════════════════ */
+    /* RESET & BASE */
     *, *::before, *::after { box-sizing: border-box; }
     * { margin: 0; padding: 0; }
 
@@ -115,6 +66,12 @@
     }
 
     body.nav-open { overflow: hidden; }
+
+    /* BUG FIX: Remove backdrop-filter when mobile menu is open */
+    body.nav-open .nav {
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
+    }
 
     h1, h2, h3, h4, h5, h6 {
       font-family: var(--font-heading);
@@ -137,9 +94,7 @@
       outline-offset: 3px;
     }
 
-    /* ═══════════════════════════════════════════
-       UTILITIES
-       ═══════════════════════════════════════════ */
+    /* UTILITIES */
     .container {
       max-width: var(--max-width);
       margin: 0 auto;
@@ -188,9 +143,7 @@
       text-align: center;
     }
 
-    /* ═══════════════════════════════════════════
-       BUTTONS
-       ═══════════════════════════════════════════ */
+    /* BUTTONS */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -207,1178 +160,391 @@
       white-space: nowrap;
     }
 
-    .btn--gold {
-      background: var(--color-gold);
-      color: var(--color-black);
-      border-color: var(--color-gold);
-    }
-    .btn--gold:hover {
-      background: var(--color-gold-light);
-      border-color: var(--color-gold-light);
-      transform: translateY(-1px);
-      box-shadow: 0 4px 12px rgba(201, 168, 76, 0.3);
-    }
+    .btn--gold { background: var(--color-gold); color: var(--color-black); border-color: var(--color-gold); }
+    .btn--gold:hover { background: var(--color-gold-light); border-color: var(--color-gold-light); transform: translateY(-1px); box-shadow: 0 4px 12px rgba(201, 168, 76, 0.3); }
+    .btn--crimson { background: var(--color-crimson); color: var(--color-white-pure); border-color: var(--color-crimson); }
+    .btn--crimson:hover { background: #a8182f; border-color: #a8182f; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(196, 30, 58, 0.3); }
+    .btn--outline { background: transparent; color: var(--color-white-pure); border-color: rgba(255,255,255,0.4); }
+    .btn--outline:hover { border-color: var(--color-white-pure); background: rgba(255,255,255,0.08); }
+    .btn--lg { padding: 16px 36px; font-size: 1.05rem; }
 
-    .btn--crimson {
-      background: var(--color-crimson);
-      color: var(--color-white-pure);
-      border-color: var(--color-crimson);
-    }
-    .btn--crimson:hover {
-      background: #a8182f;
-      border-color: #a8182f;
-      transform: translateY(-1px);
-      box-shadow: 0 4px 12px rgba(196, 30, 58, 0.3);
-    }
+    /* SCROLL ANIMATIONS */
+    .fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease-out, transform 0.7s ease-out; }
+    .fade-up.is-visible { opacity: 1; transform: translateY(0); }
+    @media (prefers-reduced-motion: reduce) { .fade-up { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
 
-    .btn--outline {
-      background: transparent;
-      color: var(--color-white-pure);
-      border-color: rgba(255,255,255,0.4);
-    }
-    .btn--outline:hover {
-      border-color: var(--color-white-pure);
-      background: rgba(255,255,255,0.08);
-    }
-
-    .btn--outline-dark {
-      background: transparent;
-      color: var(--color-black);
-      border-color: var(--color-black);
-    }
-    .btn--outline-dark:hover {
-      background: var(--color-black);
-      color: var(--color-white);
-    }
-
-    .btn--lg {
-      padding: 16px 36px;
-      font-size: 1.05rem;
-    }
-
-    /* ═══════════════════════════════════════════
-       SCROLL ANIMATIONS
-       ═══════════════════════════════════════════ */
-    .fade-up {
-      opacity: 0;
-      transform: translateY(30px);
-      transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-    }
-
-    .fade-up.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      .fade-up {
-        opacity: 1;
-        transform: none;
-        transition: none;
-      }
-      html { scroll-behavior: auto; }
-    }
-
-    /* ═══════════════════════════════════════════
-       NAVIGATION
-       ═══════════════════════════════════════════ */
-    .nav {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      background: rgba(26, 26, 26, 0.97);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      height: var(--nav-height);
-      transition: box-shadow var(--transition-base);
-    }
-
-    .nav.is-scrolled {
-      box-shadow: 0 2px 20px rgba(0,0,0,0.3);
-    }
-
-    .nav__inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 100%;
-    }
-
-    .nav__logo {
-      font-family: var(--font-heading);
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--color-gold);
-      flex-shrink: 0;
-      letter-spacing: 0.01em;
-    }
-
-    .nav__logo span {
-      font-weight: 400;
-      opacity: 0.7;
-      margin-left: 6px;
-      font-size: 0.95em;
-    }
-
-    .nav__menu ul {
-      display: flex;
-      gap: 32px;
-    }
-
-    .nav__menu a {
-      color: rgba(255,255,255,0.75);
-      font-size: 0.9rem;
-      font-weight: 500;
-      letter-spacing: 0.02em;
-      position: relative;
-      padding: 4px 0;
-    }
-
-    .nav__menu a::after {
-      content: '';
-      position: absolute;
-      bottom: -2px;
-      left: 0;
-      width: 0;
-      height: 2px;
-      background: var(--color-gold);
-      transition: width var(--transition-base);
-    }
-
-    .nav__menu a:hover,
-    .nav__menu a.is-active {
-      color: var(--color-white-pure);
-    }
-
-    .nav__menu a:hover::after,
-    .nav__menu a.is-active::after {
-      width: 100%;
-    }
-
-    .nav__cta {
-      font-size: 0.85rem;
-      padding: 10px 20px;
-    }
-
-    .nav__toggle {
-      display: none;
-      background: none;
-      border: none;
-      cursor: pointer;
-      width: 28px;
-      height: 20px;
-      position: relative;
-      z-index: 1001;
-    }
-
-    .nav__toggle span {
-      display: block;
-      width: 100%;
-      height: 2px;
-      background: var(--color-white-pure);
-      border-radius: 2px;
-      position: absolute;
-      left: 0;
-      transition: all 0.3s ease;
-    }
-
+    /* NAVIGATION & LANG SWITCHER */
+    .nav { position: sticky; top: 0; z-index: 1000; background: rgba(26, 26, 26, 0.97); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); height: var(--nav-height); transition: box-shadow var(--transition-base); }
+    .nav.is-scrolled { box-shadow: 0 2px 20px rgba(0,0,0,0.3); }
+    .nav__inner { display: flex; align-items: center; justify-content: space-between; height: 100%; }
+    .nav__logo { font-family: var(--font-heading); font-size: 1.2rem; font-weight: 700; color: var(--color-gold); flex-shrink: 0; letter-spacing: 0.01em; }
+    .nav__logo span { font-weight: 400; opacity: 0.7; margin-left: 6px; font-size: 0.95em; }
+    .nav__menu ul { display: flex; gap: 32px; }
+    .nav__menu a:not(.btn) { color: rgba(255,255,255,0.75); font-size: 0.9rem; font-weight: 500; letter-spacing: 0.02em; position: relative; padding: 4px 0; }
+    .nav__menu a:not(.btn)::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 2px; background: var(--color-gold); transition: width var(--transition-base); }
+    .nav__menu a:not(.btn):hover, .nav__menu a:not(.btn).is-active { color: var(--color-white-pure); }
+    .nav__menu a:not(.btn):hover::after, .nav__menu a:not(.btn).is-active::after { width: 100%; }
+    .nav__end { display: flex; align-items: center; gap: 20px; }
+    
+    .lang-switcher { display: flex; gap: 6px; align-items: center; }
+    .lang-btn { background: transparent; border: 1px solid rgba(255,255,255,0.2); color: rgba(255,255,255,0.6); border-radius: 4px; padding: 4px 8px; font-family: var(--font-body); font-size: 0.75rem; font-weight: 600; cursor: pointer; transition: all var(--transition-base); }
+    .lang-btn:hover { border-color: rgba(255,255,255,0.5); color: rgba(255,255,255,0.9); }
+    .lang-btn.is-active { background: rgba(201, 168, 76, 0.15); border-color: var(--color-gold); color: var(--color-gold); }
+    
+    .nav__cta { font-size: 0.85rem; padding: 10px 20px; }
+    .nav__toggle { display: none; background: none; border: none; cursor: pointer; width: 28px; height: 20px; position: relative; z-index: 1001; }
+    .nav__toggle span { display: block; width: 100%; height: 2px; background: var(--color-white-pure); border-radius: 2px; position: absolute; left: 0; transition: all 0.3s ease; }
     .nav__toggle span:nth-child(1) { top: 0; }
     .nav__toggle span:nth-child(2) { top: 9px; }
     .nav__toggle span:nth-child(3) { top: 18px; }
-
-    .nav__toggle[aria-expanded="true"] span:nth-child(1) {
-      top: 9px;
-      transform: rotate(45deg);
-    }
-    .nav__toggle[aria-expanded="true"] span:nth-child(2) {
-      opacity: 0;
-    }
-    .nav__toggle[aria-expanded="true"] span:nth-child(3) {
-      top: 9px;
-      transform: rotate(-45deg);
-    }
+    .nav__toggle[aria-expanded="true"] span:nth-child(1) { top: 9px; transform: rotate(45deg); }
+    .nav__toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+    .nav__toggle[aria-expanded="true"] span:nth-child(3) { top: 9px; transform: rotate(-45deg); }
 
     /* Mobile nav */
-    @media (max-width: 767px) {
+    @media (max-width: 900px) {
+      .nav__menu { display: none; }
       .nav__toggle { display: block; }
-
-      .nav__menu {
-        position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        background: rgba(26, 26, 26, 0.98);
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        opacity: 0;
-        visibility: hidden;
-        transition: opacity 0.3s ease, visibility 0.3s ease;
-      }
-
-      .nav__menu.is-open {
-        opacity: 1;
-        visibility: visible;
-      }
-
-      .nav__menu ul {
-        flex-direction: column;
-        align-items: center;
-        gap: 28px;
-      }
-
-      .nav__menu a {
-        font-size: 1.3rem;
-      }
-
-      .nav__cta--desktop { display: none; }
-    }
-
-    @media (min-width: 768px) {
-      .nav__cta--mobile { display: none; }
-    }
-
-    /* ═══════════════════════════════════════════
-       HERO
-       ═══════════════════════════════════════════ */
-    .hero {
-      position: relative;
-      min-height: 100vh;
-      min-height: 100dvh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      background: var(--color-black);
-    }
-
-    .hero__bg {
-      position: absolute;
-      inset: 0;
-      background:
-        radial-gradient(ellipse at 30% 20%, rgba(196, 30, 58, 0.12) 0%, transparent 60%),
-        radial-gradient(ellipse at 70% 80%, rgba(201, 168, 76, 0.08) 0%, transparent 50%),
-        radial-gradient(ellipse at 50% 50%, rgba(40, 30, 30, 1) 0%, rgba(26, 26, 26, 1) 70%);
-    }
-
-    .hero__bg::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: repeating-linear-gradient(
-        90deg,
-        transparent,
-        transparent 80px,
-        rgba(201, 168, 76, 0.03) 80px,
-        rgba(201, 168, 76, 0.03) 81px
-      );
-    }
-
-    .hero__bg::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(ellipse at center, transparent 40%, rgba(26,26,26,0.6) 100%);
-    }
-
-    .hero__content {
-      position: relative;
-      z-index: 2;
-      text-align: center;
-      padding: 120px 24px 80px;
-    }
-
-    .hero__badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 8px 20px;
-      border: 1px solid rgba(201, 168, 76, 0.4);
-      border-radius: 100px;
-      color: var(--color-gold);
-      font-size: 0.85rem;
-      font-weight: 500;
-      letter-spacing: 0.05em;
-      margin-bottom: 28px;
-      background: rgba(201, 168, 76, 0.06);
-    }
-
-    .hero h1 {
-      font-size: clamp(2.5rem, 7vw, 5rem);
-      color: var(--color-white-pure);
-      margin-bottom: 8px;
-      letter-spacing: -0.01em;
-    }
-
-    .hero h1 span {
-      display: block;
-      font-size: 0.45em;
-      color: var(--color-gold);
-      font-weight: 400;
-      letter-spacing: 0.15em;
-      margin-top: 8px;
-    }
-
-    .hero__tagline {
-      font-size: clamp(1rem, 2.5vw, 1.25rem);
-      color: rgba(255,255,255,0.7);
-      max-width: 600px;
-      margin: 0 auto 40px;
-      line-height: 1.6;
-    }
-
-    .hero__actions {
-      display: flex;
-      gap: 16px;
-      justify-content: center;
-      flex-wrap: wrap;
-      margin-bottom: 28px;
-    }
-
-    .hero__walk-in {
-      font-size: 0.9rem;
-      color: rgba(255,255,255,0.45);
-      letter-spacing: 0.03em;
-    }
-
-    /* ═══════════════════════════════════════════
-       SERVICES
-       ═══════════════════════════════════════════ */
-    .services {
-      background: var(--color-white);
-    }
-
-    .services__header {
-      text-align: center;
-      margin-bottom: 56px;
-    }
-
-    .services__grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 24px;
-      margin-bottom: 48px;
-    }
-
-    .service-card {
-      background: var(--color-white-pure);
-      border: 1px solid rgba(0,0,0,0.06);
-      border-radius: var(--radius-md);
-      padding: 36px 24px;
-      text-align: center;
-      transition: transform var(--transition-base), box-shadow var(--transition-base);
-    }
-
-    .service-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-md);
-    }
-
-    .service-card__icon {
-      width: 64px;
-      height: 64px;
-      border-radius: 50%;
-      border: 2px solid var(--color-gold);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin: 0 auto 20px;
-      background: rgba(201, 168, 76, 0.06);
-    }
-
-    .service-card__icon svg {
-      width: 28px;
-      height: 28px;
-      stroke: var(--color-gold);
-      fill: none;
-      stroke-width: 1.5;
-      stroke-linecap: round;
-      stroke-linejoin: round;
-    }
-
-    .service-card h3 {
-      font-family: var(--font-body);
-      font-size: 1.1rem;
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
-
-    .service-card p {
-      font-size: 0.9rem;
-      color: var(--color-gray);
-      line-height: 1.5;
-      margin-bottom: 16px;
-    }
-
-    .service-card__price {
-      font-weight: 700;
-      color: var(--color-gold);
-      font-size: 0.95rem;
-      letter-spacing: 0.02em;
-    }
-
-    .services__note {
-      text-align: center;
-      color: var(--color-gray);
-      font-size: 0.9rem;
-      margin-bottom: 24px;
-    }
-
-    .services__cta {
-      text-align: center;
-    }
-
-    /* ═══════════════════════════════════════════
-       ABOUT
-       ═══════════════════════════════════════════ */
-    .about {
-      background: var(--color-beige);
-    }
-
-    .about__inner {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 48px;
-      align-items: center;
-    }
-
-    .about__text p {
-      color: #555;
-      margin-top: 20px;
-      line-height: 1.7;
-    }
-
-    .about__text p:first-of-type {
-      margin-top: 28px;
-    }
-
-    .about__highlights {
-      margin-top: 28px;
-      display: grid;
-      gap: 12px;
-    }
-
-    .about__highlights li {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      font-weight: 500;
-      color: var(--color-black);
-    }
-
-    .about__highlights li::before {
-      content: '';
-      flex-shrink: 0;
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: var(--color-gold);
-      display: flex;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231A1A1A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 13l4 4L19 7'/%3E%3C/svg%3E");
-      background-size: 14px;
-      background-repeat: no-repeat;
-      background-position: center;
-    }
-
-    .about__image-wrapper {
-      position: relative;
-    }
-
-    .about__placeholder {
-      aspect-ratio: 4/3;
-      border-radius: var(--radius-md);
-      background:
-        linear-gradient(135deg, #2a2222 0%, #1A1A1A 50%, #222 100%);
-      border: 1px solid rgba(201, 168, 76, 0.2);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      overflow: hidden;
-      position: relative;
-    }
-
-    .about__placeholder::before {
-      content: '';
-      position: absolute;
-      inset: 12px;
-      border: 1px solid rgba(201, 168, 76, 0.1);
-      border-radius: 8px;
-    }
-
-    .about__placeholder svg {
-      width: 48px;
-      height: 48px;
-      stroke: var(--color-gold);
-      opacity: 0.4;
-      fill: none;
-      stroke-width: 1;
-    }
-
-    .about__placeholder span {
-      color: rgba(201, 168, 76, 0.4);
-      font-size: 0.8rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    @media (min-width: 768px) {
-      .about__inner {
-        grid-template-columns: 1.1fr 0.9fr;
-      }
-    }
-
-    /* ═══════════════════════════════════════════
-       GALLERY
-       ═══════════════════════════════════════════ */
-    .gallery {
-      background: var(--color-black);
-    }
-
-    .gallery .section-title,
-    .gallery .section-subtitle {
-      color: var(--color-white-pure);
-    }
-
-    .gallery .section-subtitle {
-      color: rgba(255,255,255,0.5);
-    }
-
-    .gallery__grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 16px;
-    }
-
-    .gallery__item {
-      aspect-ratio: 4/3;
-      border-radius: var(--radius-sm);
-      overflow: hidden;
-      position: relative;
-      cursor: pointer;
-    }
-
-    .gallery__placeholder {
-      width: 100%;
-      height: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      transition: transform 0.5s ease;
-    }
-
-    .gallery__item:hover .gallery__placeholder {
-      transform: scale(1.05);
-    }
-
-    .gallery__placeholder--1 {
-      background: linear-gradient(135deg, #2a1a1a 0%, #1A1A1A 50%, #1a1a2a 100%);
-    }
-    .gallery__placeholder--2 {
-      background: linear-gradient(225deg, #2a2222 0%, #1A1A1A 50%, #222a22 100%);
-    }
-    .gallery__placeholder--3 {
-      background: linear-gradient(45deg, #1a1a2a 0%, #1A1A1A 50%, #2a1a1a 100%);
-    }
-    .gallery__placeholder--4 {
-      background: linear-gradient(315deg, #222a22 0%, #1A1A1A 50%, #2a2222 100%);
-    }
-    .gallery__placeholder--5 {
-      background: linear-gradient(180deg, #2a1a2a 0%, #1A1A1A 50%, #1a2a2a 100%);
-    }
-    .gallery__placeholder--6 {
-      background: linear-gradient(0deg, #1a2a1a 0%, #1A1A1A 50%, #2a1a2a 100%);
-    }
-
-    .gallery__placeholder svg {
-      width: 32px;
-      height: 32px;
-      stroke: rgba(201, 168, 76, 0.25);
-      fill: none;
-      stroke-width: 1;
-    }
-
-    .gallery__placeholder span {
-      color: rgba(201, 168, 76, 0.25);
-      font-size: 0.75rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    .gallery__item::after {
-      content: '';
-      position: absolute;
-      inset: 8px;
-      border: 1px solid rgba(201, 168, 76, 0.1);
-      border-radius: 4px;
-      pointer-events: none;
-      transition: border-color var(--transition-base);
-    }
-
-    .gallery__item:hover::after {
-      border-color: rgba(201, 168, 76, 0.3);
-    }
-
-    @media (min-width: 480px) {
-      .gallery__grid { grid-template-columns: repeat(2, 1fr); }
-    }
-
-    @media (min-width: 1024px) {
-      .gallery__grid { grid-template-columns: repeat(3, 1fr); }
-    }
-
-    /* ═══════════════════════════════════════════
-       TESTIMONIALS
-       ═══════════════════════════════════════════ */
-    .testimonials {
-      background: var(--color-white);
-    }
-
-    .testimonials__header {
-      text-align: center;
-      margin-bottom: 56px;
-    }
-
-    .testimonials__grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 24px;
-    }
-
-    .testimonial-card {
-      background: var(--color-white-pure);
-      border-left: 4px solid var(--color-gold);
-      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-      padding: 28px 28px 24px;
-      box-shadow: var(--shadow-sm);
-      transition: box-shadow var(--transition-base), transform var(--transition-base);
-    }
-
-    .testimonial-card:hover {
-      box-shadow: var(--shadow-md);
-      transform: translateY(-2px);
-    }
-
-    .testimonial-card__stars {
-      color: var(--color-gold);
-      font-size: 1rem;
-      letter-spacing: 2px;
-      margin-bottom: 14px;
-    }
-
-    .testimonial-card p {
-      font-size: 0.95rem;
-      line-height: 1.7;
-      color: #444;
-      font-style: italic;
-      margin-bottom: 16px;
-    }
-
-    .testimonial-card cite {
-      font-style: normal;
-      font-weight: 600;
-      font-size: 0.85rem;
-      color: var(--color-black);
-      letter-spacing: 0.02em;
-    }
-
-    .testimonial-card cite span {
-      font-weight: 400;
-      color: var(--color-gray);
-      margin-left: 6px;
-    }
-
-    @media (min-width: 768px) {
-      .testimonials__grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (min-width: 1024px) {
-      .testimonials__grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-      .testimonial-card:nth-child(4) {
-        grid-column: 1 / 2;
-      }
-      .testimonial-card:nth-child(5) {
-        grid-column: 2 / 3;
-      }
-    }
-
-    /* ═══════════════════════════════════════════
-       INFO / LOCATION
-       ═══════════════════════════════════════════ */
-    .info {
-      background: var(--color-beige);
-    }
-
-    .info__inner {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 48px;
-    }
-
-    .info__block {
-      margin-bottom: 32px;
-    }
-
-    .info__block:last-child {
-      margin-bottom: 0;
-    }
-
-    .info__block h3 {
-      font-family: var(--font-body);
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--color-gray);
-      margin-bottom: 10px;
-    }
-
-    .info__block p,
-    .info__block address,
-    .info__block li {
-      font-size: 1rem;
-      line-height: 1.7;
-      color: #444;
-    }
-
-    .info__block a {
-      color: var(--color-crimson);
-      font-weight: 600;
-    }
-
-    .info__block a:hover {
-      text-decoration: underline;
-    }
-
-    .info__phone-big {
-      font-size: clamp(1.4rem, 3vw, 1.8rem) !important;
-      font-weight: 700 !important;
-      color: var(--color-crimson) !important;
-      display: inline-block;
-    }
-
-    .info__block ul {
-      display: grid;
-      gap: 6px;
-    }
-
-    .info__block li {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .info__block li svg {
-      width: 18px;
-      height: 18px;
-      stroke: var(--color-gold);
-      fill: none;
-      stroke-width: 1.5;
-      flex-shrink: 0;
-    }
-
-    .info__hours-table {
-      width: 100%;
-      border-collapse: collapse;
-    }
-
-    .info__hours-table td {
-      padding: 6px 0;
-      font-size: 0.95rem;
-      color: #444;
-    }
-
-    .info__hours-table td:first-child {
-      font-weight: 600;
-      color: var(--color-black);
-      width: 140px;
-    }
-
-    .info__map-wrapper {
-      border-radius: var(--radius-md);
-      overflow: hidden;
-      box-shadow: var(--shadow-md);
-      background: var(--color-black);
-    }
-
-    .info__map-wrapper iframe {
-      width: 100%;
-      height: 400px;
-      display: block;
-    }
-
-    @media (min-width: 768px) {
-      .info__inner {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    /* ═══════════════════════════════════════════
-       CALL TO ACTION BANNER
-       ═══════════════════════════════════════════ */
-    .cta-banner {
-      background: var(--color-crimson);
-      padding: 56px 0;
-      text-align: center;
-    }
-
-    .cta-banner h2 {
-      color: var(--color-white-pure);
-      font-size: clamp(1.5rem, 4vw, 2.5rem);
-      margin-bottom: 12px;
-    }
-
-    .cta-banner p {
-      color: rgba(255,255,255,0.8);
-      font-size: 1.1rem;
-      margin-bottom: 28px;
-    }
-
-    .cta-banner .btn--gold:hover {
-      background: var(--color-white-pure);
-      color: var(--color-crimson);
-      border-color: var(--color-white-pure);
-    }
-
-    /* ═══════════════════════════════════════════
-       FOOTER
-       ═══════════════════════════════════════════ */
-    .footer {
-      background: var(--color-black);
-      padding: 64px 0 0;
-    }
-
-    .footer__inner {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 40px;
-      padding-bottom: 48px;
-    }
-
-    .footer__brand p:first-child {
-      font-family: var(--font-heading);
-      font-size: 1.3rem;
-      font-weight: 700;
-      color: var(--color-gold);
-      margin-bottom: 8px;
-    }
-
-    .footer__brand p:last-child {
-      color: var(--color-gray);
-      font-size: 0.9rem;
-    }
-
-    .footer h4 {
-      font-family: var(--font-body);
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--color-gray);
-      margin-bottom: 16px;
-    }
-
-    .footer__links a {
-      display: block;
-      color: rgba(255,255,255,0.6);
-      font-size: 0.9rem;
-      padding: 4px 0;
-      transition: color var(--transition-base);
-    }
-
-    .footer__links a:hover {
-      color: var(--color-gold);
-    }
-
-    .footer__contact p,
-    .footer__contact address {
-      color: rgba(255,255,255,0.6);
-      font-size: 0.9rem;
-      line-height: 1.7;
-    }
-
-    .footer__contact a {
-      color: var(--color-gold);
-    }
-
-    .footer__contact a:hover {
-      text-decoration: underline;
-    }
-
-    .footer__bottom {
-      border-top: 1px solid rgba(255,255,255,0.08);
-      padding: 20px 0;
-      text-align: center;
-    }
-
-    .footer__bottom p {
-      color: rgba(255,255,255,0.3);
-      font-size: 0.8rem;
-    }
-
-    @media (min-width: 768px) {
-      .footer__inner {
-        grid-template-columns: 1.5fr 1fr 1fr;
-      }
-    }
-
-    /* ═══════════════════════════════════════════
-       RESPONSIVE TWEAKS
-       ═══════════════════════════════════════════ */
-    @media (min-width: 1024px) {
-      .section-padding {
-        padding: 96px 0;
-      }
-
-      .hero__content {
-        padding: 160px 24px 120px;
-      }
-    }
+      .nav__cta--desktop, .lang-switcher--desktop { display: none; }
+      .nav__menu { position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(26, 26, 26, 0.98); display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: opacity 0.3s ease, visibility 0.3s ease; }
+      .nav__menu.is-open { opacity: 1; visibility: visible; }
+      .nav__menu ul { flex-direction: column; align-items: center; gap: 28px; margin-bottom: 40px; }
+      .nav__menu a:not(.btn) { font-size: 1.3rem; }
+      .lang-switcher--mobile { display: flex; gap: 12px; margin-bottom: 32px; }
+      .lang-switcher--mobile .lang-btn { font-size: 0.9rem; padding: 6px 14px; }
+    }
+    @media (min-width: 901px) { .nav__cta--mobile, .lang-switcher--mobile { display: none; } .nav__toggle { display: none; } }
+
+    /* OTHER SECTIONS */
+    .hero { position: relative; min-height: 100vh; min-height: 100dvh; display: flex; align-items: center; justify-content: center; overflow: hidden; background: var(--color-black); }
+    .hero__bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 20%, rgba(196, 30, 58, 0.12) 0%, transparent 60%), radial-gradient(ellipse at 70% 80%, rgba(201, 168, 76, 0.08) 0%, transparent 50%), radial-gradient(ellipse at 50% 50%, rgba(40, 30, 30, 1) 0%, rgba(26, 26, 26, 1) 70%); }
+    .hero__bg::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient( 90deg, transparent, transparent 80px, rgba(201, 168, 76, 0.03) 80px, rgba(201, 168, 76, 0.03) 81px ); }
+    .hero__bg::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 40%, rgba(26,26,26,0.6) 100%); }
+    .hero__content { position: relative; z-index: 2; text-align: center; padding: 120px 24px 80px; }
+    .hero__badge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 20px; border: 1px solid rgba(201, 168, 76, 0.4); border-radius: 100px; color: var(--color-gold); font-size: 0.85rem; font-weight: 500; letter-spacing: 0.05em; margin-bottom: 28px; background: rgba(201, 168, 76, 0.06); }
+    .hero h1 { font-size: clamp(2.5rem, 7vw, 5rem); color: var(--color-white-pure); margin-bottom: 8px; letter-spacing: -0.01em; }
+    .hero h1 span { display: block; font-size: 0.45em; color: var(--color-gold); font-weight: 400; letter-spacing: 0.15em; margin-top: 8px; }
+    .hero__tagline { font-size: clamp(1rem, 2.5vw, 1.25rem); color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto 40px; line-height: 1.6; }
+    .hero__actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 28px; }
+    .hero__walk-in { font-size: 0.9rem; color: rgba(255,255,255,0.45); letter-spacing: 0.03em; }
+
+    .services { background: var(--color-white); }
+    .services__header { text-align: center; margin-bottom: 56px; }
+    .services__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-bottom: 48px; }
+    .service-card { background: var(--color-white-pure); border: 1px solid rgba(0,0,0,0.06); border-radius: var(--radius-md); padding: 36px 24px; text-align: center; transition: transform var(--transition-base), box-shadow var(--transition-base); }
+    .service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .service-card__icon { width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--color-gold); display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; background: rgba(201, 168, 76, 0.06); }
+    .service-card__icon svg { width: 28px; height: 28px; stroke: var(--color-gold); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .service-card h3 { font-family: var(--font-body); font-size: 1.1rem; font-weight: 700; margin-bottom: 10px; }
+    .service-card p { font-size: 0.9rem; color: var(--color-gray); line-height: 1.5; margin-bottom: 16px; }
+    .service-card__price { font-weight: 700; color: var(--color-gold); font-size: 0.95rem; letter-spacing: 0.02em; }
+    .services__note { text-align: center; color: var(--color-gray); font-size: 0.9rem; margin-bottom: 24px; max-width: 800px; margin-left: auto; margin-right: auto; }
+    .services__cta { text-align: center; }
+    
+    .about { background: var(--color-beige); }
+    .about__inner { display: grid; grid-template-columns: 1fr; gap: 48px; align-items: center; }
+    .about__text p { color: #555; margin-top: 20px; line-height: 1.7; }
+    .about__text p:first-of-type { margin-top: 28px; }
+    .about__highlights { margin-top: 28px; display: grid; gap: 12px; }
+    .about__highlights li { display: flex; align-items: center; gap: 12px; font-weight: 500; color: var(--color-black); }
+    .about__highlights li::before { content: ''; flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: var(--color-gold); display: flex; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231A1A1A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 13l4 4L19 7'/%3E%3C/svg%3E"); background-size: 14px; background-repeat: no-repeat; background-position: center; }
+    .about__image-wrapper { position: relative; }
+    .about__placeholder { aspect-ratio: 4/3; border-radius: var(--radius-md); background: linear-gradient(135deg, #2a2222 0%, #1A1A1A 50%, #222 100%); border: 1px solid rgba(201, 168, 76, 0.2); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; overflow: hidden; position: relative; }
+    .about__placeholder::before { content: ''; position: absolute; inset: 12px; border: 1px solid rgba(201, 168, 76, 0.1); border-radius: 8px; }
+    .about__placeholder svg { width: 48px; height: 48px; stroke: var(--color-gold); opacity: 0.4; fill: none; stroke-width: 1; }
+    .about__placeholder span { color: rgba(201, 168, 76, 0.4); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; }
+    @media (min-width: 768px) { .about__inner { grid-template-columns: 1.1fr 0.9fr; } }
+    
+    .gallery { background: var(--color-black); }
+    .gallery .section-title, .gallery .section-subtitle { color: var(--color-white-pure); }
+    .gallery .section-subtitle { color: rgba(255,255,255,0.5); }
+    .gallery__grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    .gallery__item { aspect-ratio: 4/3; border-radius: var(--radius-sm); overflow: hidden; position: relative; cursor: pointer; }
+    .gallery__placeholder { width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; transition: transform 0.5s ease; }
+    .gallery__item:hover .gallery__placeholder { transform: scale(1.05); }
+    .gallery__placeholder--1 { background: linear-gradient(135deg, #2a1a1a 0%, #1A1A1A 50%, #1a1a2a 100%); }
+    .gallery__placeholder--2 { background: linear-gradient(225deg, #2a2222 0%, #1A1A1A 50%, #222a22 100%); }
+    .gallery__placeholder--3 { background: linear-gradient(45deg, #1a1a2a 0%, #1A1A1A 50%, #2a1a1a 100%); }
+    .gallery__placeholder--4 { background: linear-gradient(315deg, #222a22 0%, #1A1A1A 50%, #2a2222 100%); }
+    .gallery__placeholder--5 { background: linear-gradient(180deg, #2a1a2a 0%, #1A1A1A 50%, #1a2a2a 100%); }
+    .gallery__placeholder--6 { background: linear-gradient(0deg, #1a2a1a 0%, #1A1A1A 50%, #2a1a2a 100%); }
+    .gallery__placeholder svg { width: 32px; height: 32px; stroke: rgba(201, 168, 76, 0.25); fill: none; stroke-width: 1; }
+    .gallery__placeholder span { color: rgba(201, 168, 76, 0.25); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; }
+    .gallery__item::after { content: ''; position: absolute; inset: 8px; border: 1px solid rgba(201, 168, 76, 0.1); border-radius: 4px; pointer-events: none; transition: border-color var(--transition-base); }
+    .gallery__item:hover::after { border-color: rgba(201, 168, 76, 0.3); }
+    @media (min-width: 480px) { .gallery__grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .gallery__grid { grid-template-columns: repeat(3, 1fr); } }
+    
+    .testimonials { background: var(--color-white); }
+    .testimonials__header { text-align: center; margin-bottom: 56px; }
+    .testimonials__grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    .testimonial-card { background: var(--color-white-pure); border-left: 4px solid var(--color-gold); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 28px 28px 24px; box-shadow: var(--shadow-sm); transition: box-shadow var(--transition-base), transform var(--transition-base); }
+    .testimonial-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+    .testimonial-card__stars { color: var(--color-gold); font-size: 1rem; letter-spacing: 2px; margin-bottom: 14px; }
+    .testimonial-card p { font-size: 0.95rem; line-height: 1.7; color: #444; font-style: italic; margin-bottom: 16px; }
+    .testimonial-card cite { font-style: normal; font-weight: 600; font-size: 0.85rem; color: var(--color-black); letter-spacing: 0.02em; }
+    .testimonial-card cite span { font-weight: 400; color: var(--color-gray); margin-left: 6px; }
+    @media (min-width: 768px) { .testimonials__grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 1024px) { .testimonials__grid { grid-template-columns: repeat(3, 1fr); } .testimonial-card:nth-child(4) { grid-column: 1 / 2; } .testimonial-card:nth-child(5) { grid-column: 2 / 3; } }
+    
+    .info { background: var(--color-beige); }
+    .info__inner { display: grid; grid-template-columns: 1fr; gap: 48px; }
+    .info__block { margin-bottom: 32px; }
+    .info__block:last-child { margin-bottom: 0; }
+    .info__block h3 { font-family: var(--font-body); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-gray); margin-bottom: 10px; }
+    .info__block p, .info__block address, .info__block li { font-size: 1rem; line-height: 1.7; color: #444; }
+    .info__block a { color: var(--color-crimson); font-weight: 600; }
+    .info__block a:hover { text-decoration: underline; }
+    .info__phone-big { font-size: clamp(1.4rem, 3vw, 1.8rem) !important; font-weight: 700 !important; color: var(--color-crimson) !important; display: inline-block; }
+    .info__block ul { display: grid; gap: 6px; }
+    .info__block li { display: flex; align-items: center; gap: 10px; }
+    .info__block li svg { width: 18px; height: 18px; stroke: var(--color-gold); fill: none; stroke-width: 1.5; flex-shrink: 0; }
+    .info__hours-table { width: 100%; border-collapse: collapse; }
+    .info__hours-table td { padding: 6px 0; font-size: 0.95rem; color: #444; }
+    .info__hours-table td:first-child { font-weight: 600; color: var(--color-black); width: 140px; }
+    .info__map-wrapper { border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-md); background: var(--color-black); }
+    .info__map-wrapper iframe { width: 100%; height: 400px; display: block; }
+    @media (min-width: 768px) { .info__inner { grid-template-columns: 1fr 1fr; } }
+    
+    .cta-banner { background: var(--color-crimson); padding: 56px 0; text-align: center; }
+    .cta-banner h2 { color: var(--color-white-pure); font-size: clamp(1.5rem, 4vw, 2.5rem); margin-bottom: 12px; }
+    .cta-banner p { color: rgba(255,255,255,0.8); font-size: 1.1rem; margin-bottom: 28px; }
+    .cta-banner .btn--gold:hover { background: var(--color-white-pure); color: var(--color-crimson); border-color: var(--color-white-pure); }
+    
+    .footer { background: var(--color-black); padding: 64px 0 0; }
+    .footer__inner { display: grid; grid-template-columns: 1fr; gap: 40px; padding-bottom: 48px; }
+    .footer__brand p:first-child { font-family: var(--font-heading); font-size: 1.3rem; font-weight: 700; color: var(--color-gold); margin-bottom: 8px; }
+    .footer__brand p:last-child { color: var(--color-gray); font-size: 0.9rem; }
+    .footer h4 { font-family: var(--font-body); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-gray); margin-bottom: 16px; }
+    .footer__links a { display: block; color: rgba(255,255,255,0.6); font-size: 0.9rem; padding: 4px 0; transition: color var(--transition-base); }
+    .footer__links a:hover { color: var(--color-gold); }
+    .footer__contact p, .footer__contact address { color: rgba(255,255,255,0.6); font-size: 0.9rem; line-height: 1.7; }
+    .footer__contact a { color: var(--color-gold); }
+    .footer__contact a:hover { text-decoration: underline; }
+    .footer__bottom { border-top: 1px solid rgba(255,255,255,0.08); padding: 20px 0; text-align: center; }
+    .footer__bottom p { color: rgba(255,255,255,0.3); font-size: 0.8rem; }
+    @media (min-width: 768px) { .footer__inner { grid-template-columns: 1.5fr 1fr 1fr; } }
+    @media (min-width: 1024px) { .section-padding { padding: 96px 0; } .hero__content { padding: 160px 24px 120px; } }
   </style>
 </head>
 <body>
 
-  <!-- ════════════════════════════════════════
-       NAVIGATION
-       ════════════════════════════════════════ -->
   <header class="nav" role="banner">
     <div class="container nav__inner">
       <a class="nav__logo" href="#hero">Top Hair Studio <span lang="zh">東田造型</span></a>
+
+      <nav class="nav__menu" role="navigation" aria-label="Main navigation">
+        <div class="lang-switcher lang-switcher--mobile">
+          <button class="lang-btn is-active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="zh">中文</button>
+          <button class="lang-btn" data-lang="ko">한국어</button>
+        </div>
+
+        <ul>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li>
+          <li><a href="#testimonials" data-i18n="nav.reviews">Reviews</a></li>
+          <li><a href="#info" data-i18n="nav.visit">Visit</a></li>
+          <li class="nav__cta--mobile"><a href="tel:+12064135978" class="btn btn--gold" data-i18n="nav.call">Call (206) 413-5978</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav__end">
+        <div class="lang-switcher lang-switcher--desktop">
+          <button class="lang-btn is-active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="zh">中文</button>
+          <button class="lang-btn" data-lang="ko">한국어</button>
+        </div>
+        
+        <a href="tel:+12064135978" class="nav__cta nav__cta--desktop btn btn--gold" data-i18n="nav.callNow">Call Now</a>
+      </div>
 
       <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
 
-      <nav class="nav__menu" role="navigation" aria-label="Main navigation">
-        <ul>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#testimonials">Reviews</a></li>
-          <li><a href="#info">Visit</a></li>
-          <li class="nav__cta--mobile"><a href="tel:+12064135978" class="btn btn--gold">Call (206) 413-5978</a></li>
-        </ul>
-      </nav>
-
-      <a href="tel:+12064135978" class="nav__cta nav__cta--desktop btn btn--gold">Call Now</a>
     </div>
   </header>
 
-  <!-- ════════════════════════════════════════
-       HERO
-       ════════════════════════════════════════ -->
   <section id="hero" class="hero">
     <div class="hero__bg" aria-hidden="true"></div>
     <div class="container hero__content">
-      <div class="hero__badge">★ 4.2 Rating — 217 Reviews</div>
-      <h1>
+      <div class="hero__badge" data-i18n="hero.rating">★ 4.2 Rating - 217 Reviews</div>
+      <h1 data-i18n="hero.title">
         Top Hair Studio
         <span lang="zh">東田造型</span>
       </h1>
-      <p class="hero__tagline">Seattle's U-District destination for precision cuts, expert color, and signature Asian hairstyling.</p>
+      <p class="hero__tagline" data-i18n="hero.tagline">Seattle's U-District destination for precision cuts, expert color, and signature Asian hairstyling.</p>
       <div class="hero__actions">
-        <a href="tel:+12064135978" class="btn btn--gold btn--lg">
+        <a href="tel:+12064135978" class="btn btn--gold btn--lg" data-i18n="hero.btn.call">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
           Call (206) 413-5978
         </a>
-        <a href="#services" class="btn btn--outline btn--lg">View Services</a>
+        <a href="#services" class="btn btn--outline btn--lg" data-i18n="hero.btn.services">View Services</a>
       </div>
-      <p class="hero__walk-in">Walk-ins welcome — Open daily 11 AM – 7 PM</p>
+      <p class="hero__walk-in" data-i18n="hero.walkin">Walk-ins welcome - Open daily 11 AM - 7 PM</p>
     </div>
   </section>
 
-  <!-- ════════════════════════════════════════
-       SERVICES
-       ════════════════════════════════════════ -->
   <section id="services" class="services section-padding">
     <div class="container">
       <div class="services__header fade-up">
-        <h2 class="section-title section-title--center">Our Services</h2>
-        <p class="section-subtitle section-subtitle--center">Expert styling for every look — tailored to you</p>
+        <h2 class="section-title section-title--center" data-i18n="sec.services.title">Our Services</h2>
+        <p class="section-subtitle section-subtitle--center" data-i18n="sec.services.subtitle">Expert styling for every look - tailored to you</p>
       </div>
 
       <div class="services__grid">
-        <!-- Haircuts -->
         <div class="service-card fade-up" style="transition-delay: 0s">
-          <div class="service-card__icon">
-            <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
-          </div>
-          <h3>Haircuts</h3>
-          <p>Precision cuts for men and women, tailored to your face shape and lifestyle.</p>
-          <span class="service-card__price">From $25</span>
+          <div class="service-card__icon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg></div>
+          <h3 data-i18n="srv.cut.title">Haircut</h3>
+          <p data-i18n="srv.cut.desc">Precision cuts for short ($55), medium ($60), and long hair ($69). Includes wash and blow-dry.</p>
+          <span class="service-card__price">$55 - $69</span>
         </div>
 
-        <!-- Perms -->
         <div class="service-card fade-up" style="transition-delay: 0.1s">
-          <div class="service-card__icon">
-            <svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 011.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.555C22 5.055 17.5 2 12 2z"/><circle cx="7.5" cy="10" r="1.2"/><circle cx="10.5" cy="7" r="1.2"/><circle cx="14.5" cy="7" r="1.2"/><circle cx="17" cy="10" r="1.2"/></svg>
-          </div>
-          <h3>Perms</h3>
-          <p>Natural-looking waves and curls that transform your style with lasting volume.</p>
-          <span class="service-card__price">From $60</span>
+          <div class="service-card__icon"><svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 011.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.555C22 5.055 17.5 2 12 2z"/><circle cx="7.5" cy="10" r="1.2"/><circle cx="10.5" cy="7" r="1.2"/><circle cx="14.5" cy="7" r="1.2"/><circle cx="17" cy="10" r="1.2"/></svg></div>
+          <h3 data-i18n="srv.perm.title">Perms</h3>
+          <p data-i18n="srv.perm.desc">Styling perm ($150-$220) and premium ceramic perms ($280+). Natural-looking waves with lasting volume.</p>
+          <span class="service-card__price">$150 - $280+</span>
         </div>
 
-        <!-- Hair Coloring -->
         <div class="service-card fade-up" style="transition-delay: 0.2s">
-          <div class="service-card__icon">
-            <svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2z"/><path d="M8.5 10a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/><path d="M21 15l-5-5L5 21"/></svg>
-          </div>
-          <h3>Hair Coloring</h3>
-          <p>From subtle highlights to bold transformations — creative color work by expert hands.</p>
-          <span class="service-card__price">From $40</span>
+          <div class="service-card__icon"><svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2V5a2 2 0 00-2-2z"/><path d="M8.5 10a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/><path d="M21 15l-5-5L5 21"/></svg></div>
+          <h3 data-i18n="srv.color.title">Color & Highlights</h3>
+          <p data-i18n="srv.color.desc">Full color ($150-$220+), highlights ($280-$360+), bleaching ($75-$100), and root touch-ups ($100).</p>
+          <span class="service-card__price">From $75</span>
         </div>
 
-        <!-- Hairstyling -->
         <div class="service-card fade-up" style="transition-delay: 0.3s">
-          <div class="service-card__icon">
-            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
-          </div>
-          <h3>Hairstyling</h3>
-          <p>Event-ready looks and everyday styling. Korean-inspired cuts and trending styles.</p>
-          <span class="service-card__price">From $30</span>
+          <div class="service-card__icon"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div>
+          <h3 data-i18n="srv.straight.title">Straightening</h3>
+          <p data-i18n="srv.straight.desc">Crystal ionic straightening ($150-$350+) and permanent straight smoothing ($180-$260) for sleek results.</p>
+          <span class="service-card__price">$150 - $350+</span>
         </div>
 
-        <!-- Extensions -->
         <div class="service-card fade-up" style="transition-delay: 0.4s">
-          <div class="service-card__icon">
-            <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
-          </div>
-          <h3>Extensions</h3>
-          <p>Add length, volume, and dimension with seamless, natural-looking extensions.</p>
-          <span class="service-card__price">From $60</span>
+          <div class="service-card__icon"><svg viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0z"/></svg></div>
+          <h3 data-i18n="srv.treat.title">Treatments & Scalp Care</h3>
+          <p data-i18n="srv.treat.desc">Brazil oil treatments ($259+), deep hydration hair spas ($69-$99), and purifying scalp care ($69).</p>
+          <span class="service-card__price">$69 - $259+</span>
+        </div>
+
+        <div class="service-card fade-up" style="transition-delay: 0.5s">
+          <div class="service-card__icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+          <h3 data-i18n="srv.ext.title">Extensions</h3>
+          <p data-i18n="srv.ext.desc">Premium 6D feather hair extensions for seamless, natural-looking length and volume.</p>
+          <span class="service-card__price">From $1500</span>
         </div>
       </div>
 
-      <p class="services__note fade-up">Prices vary by hair length and complexity. Call us for a personalized quote.</p>
+      <p class="services__note fade-up" data-i18n="srv.note">Hair length guide: Short (above shoulder), Medium (shoulder length), Long (past shoulder). Thicker hair or extra length (20cm past shoulder) adds an additional 20% to base pricing.</p>
+      
       <div class="services__cta fade-up">
-        <a href="tel:+12064135978" class="btn btn--crimson btn--lg">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-          Book by Phone
+        <a href="tel:+12064135978" class="btn btn--crimson btn--lg" data-i18n="srv.btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg> Book by Phone
         </a>
       </div>
     </div>
   </section>
 
-  <!-- ════════════════════════════════════════
-       ABOUT
-       ════════════════════════════════════════ -->
   <section id="about" class="about section-padding">
     <div class="container about__inner">
       <div class="about__text fade-up">
-        <h2 class="section-title">About Top Hair Studio</h2>
-        <p>
-          Nestled on "The Ave" in Seattle's University District, Top Hair Studio <span lang="zh">東田造型</span> has been the go-to salon for students, professionals, and anyone who values truly skilled hairstyling. Our name blends English and Chinese — reflecting the bilingual, multicultural spirit of our team and clientele.
-        </p>
-        <p>
-          Our stylists — especially Jay and the owner — are renowned for their expertise in Asian and Korean hairstyles, from precision fades and two-block cuts to creative color work and elegant perms. We bring techniques inspired by Seoul and Tokyo to the heart of the UW campus community.
-        </p>
-        <p>
-          Whether you've been coming for six years or it's your very first visit, every appointment at Top Hair Studio feels like coming home. We listen, we understand, and we deliver results that leave you feeling confident.
-        </p>
+        <h2 class="section-title" data-i18n="sec.about.title">About Top Hair Studio</h2>
+        <p data-i18n="abt.p1">Nestled on "The Ave" in Seattle's University District, Top Hair Studio has been the go-to salon for students, professionals, and anyone who values truly skilled hairstyling. Our name blends English and Chinese, reflecting the bilingual, multicultural spirit of our team and clientele.</p>
+        <p data-i18n="abt.p2">Our stylists (especially Jay and the owner) are renowned for their expertise in Asian and Korean hairstyles, from precision fades and two-block cuts to creative color work and elegant perms. We bring techniques inspired by Seoul and Tokyo to the heart of the UW campus community.</p>
+        <p data-i18n="abt.p3">Whether you've been coming for six years or it's your very first visit, every appointment at Top Hair Studio feels like coming home. We listen, we understand, and we deliver results that leave you feeling confident.</p>
 
         <ul class="about__highlights">
-          <li>Specialists in Asian &amp; Korean hairstyles</li>
-          <li>Steps from UW campus on University Way</li>
-          <li>Experienced team led by Jay &amp; the owner</li>
-          <li>Walk-ins always welcome</li>
-          <li>Complimentary beverages while you wait</li>
+          <li data-i18n="abt.li1">Specialists in Asian & Korean hairstyles</li>
+          <li data-i18n="abt.li2">Steps from UW campus on University Way</li>
+          <li data-i18n="abt.li3">Experienced team led by Jay & the owner</li>
+          <li data-i18n="abt.li4">Walk-ins always welcome</li>
+          <li data-i18n="abt.li5">Complimentary beverages while you wait</li>
         </ul>
       </div>
 
       <div class="about__image-wrapper fade-up" style="transition-delay: 0.15s">
-        <div class="about__placeholder" role="img" aria-label="Top Hair Studio salon interior with signature red styling chairs and modern pendant lighting">
+        <div class="about__placeholder" role="img" aria-label="Top Hair Studio salon interior">
           <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-          <span>Salon Interior</span>
+          <span data-i18n="gal.5">Salon Interior</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ════════════════════════════════════════
-       GALLERY
-       ════════════════════════════════════════ -->
   <section id="gallery" class="gallery section-padding">
     <div class="container">
       <div class="fade-up" style="text-align: center; margin-bottom: 56px;">
-        <h2 class="section-title section-title--center">Our Work</h2>
-        <p class="section-subtitle section-subtitle--center">From the chair to the street</p>
+        <h2 class="section-title section-title--center" data-i18n="sec.gal.title">Our Work</h2>
+        <p class="section-subtitle section-subtitle--center" data-i18n="sec.gal.subtitle">From the chair to the street</p>
       </div>
 
       <div class="gallery__grid">
         <div class="gallery__item fade-up" style="transition-delay: 0s">
-          <div class="gallery__placeholder gallery__placeholder--1" role="img" aria-label="Precision haircut result">
+          <div class="gallery__placeholder gallery__placeholder--1">
             <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
-            <span>Precision Cut</span>
+            <span data-i18n="gal.1">Precision Cut</span>
           </div>
         </div>
 
         <div class="gallery__item fade-up" style="transition-delay: 0.1s">
-          <div class="gallery__placeholder gallery__placeholder--2" role="img" aria-label="Hair color transformation">
+          <div class="gallery__placeholder gallery__placeholder--2">
             <svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 011.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.555C22 5.055 17.5 2 12 2z"/></svg>
-            <span>Color Work</span>
+            <span data-i18n="gal.2">Color Work</span>
           </div>
         </div>
 
         <div class="gallery__item fade-up" style="transition-delay: 0.2s">
-          <div class="gallery__placeholder gallery__placeholder--3" role="img" aria-label="Korean-inspired hairstyle">
+          <div class="gallery__placeholder gallery__placeholder--3">
             <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-            <span>Korean Style</span>
+            <span data-i18n="gal.3">Korean Style</span>
           </div>
         </div>
 
         <div class="gallery__item fade-up" style="transition-delay: 0.3s">
-          <div class="gallery__placeholder gallery__placeholder--4" role="img" aria-label="Professional perm result">
+          <div class="gallery__placeholder gallery__placeholder--4">
             <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
-            <span>Perm Results</span>
+            <span data-i18n="gal.4">Perm Results</span>
           </div>
         </div>
 
         <div class="gallery__item fade-up" style="transition-delay: 0.4s">
-          <div class="gallery__placeholder gallery__placeholder--5" role="img" aria-label="Salon atmosphere">
+          <div class="gallery__placeholder gallery__placeholder--5">
             <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
-            <span>Studio Vibes</span>
+            <span data-i18n="gal.5">Studio Vibes</span>
           </div>
         </div>
 
         <div class="gallery__item fade-up" style="transition-delay: 0.5s">
-          <div class="gallery__placeholder gallery__placeholder--6" role="img" aria-label="Finished hairstyle showcase">
+          <div class="gallery__placeholder gallery__placeholder--6">
             <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            <span>Showcase</span>
+            <span data-i18n="gal.6">Showcase</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ════════════════════════════════════════
-       TESTIMONIALS
-       ════════════════════════════════════════ -->
   <section id="testimonials" class="testimonials section-padding">
     <div class="container">
       <div class="testimonials__header fade-up">
-        <h2 class="section-title section-title--center">What Our Clients Say</h2>
-        <p class="section-subtitle section-subtitle--center">Real reviews from real people</p>
+        <h2 class="section-title section-title--center" data-i18n="sec.rev.title">What Our Clients Say</h2>
+        <p class="section-subtitle section-subtitle--center" data-i18n="sec.rev.subtitle">Real reviews from real people</p>
       </div>
 
       <div class="testimonials__grid">
         <blockquote class="testimonial-card fade-up" style="transition-delay: 0s">
           <div class="testimonial-card__stars">★★★★★</div>
-          <p>"I've been getting my hair cut here for over six years. Every visit feels as warm and familiar as coming home. I never have to struggle to explain what I want — the owner just knows."</p>
-          <cite>Jenny Green <span>· Local Guide</span></cite>
+          <p>"I've been getting my hair cut here for over six years. Every visit feels as warm and familiar as coming home. I never have to struggle to explain what I want - the owner just knows."</p>
+          <cite>Jenny Green <span data-i18n="rev.guide">· Local Guide</span></cite>
         </blockquote>
 
         <blockquote class="testimonial-card fade-up" style="transition-delay: 0.1s">
           <div class="testimonial-card__stars">★★★★★</div>
           <p>"This barbershop near campus is truly a go-to spot for us students. Jay is incredibly skilled, has great taste, and never disappoints."</p>
-          <cite>Daniel Green <span>· Local Guide</span></cite>
+          <cite>Daniel Green <span data-i18n="rev.guide">· Local Guide</span></cite>
         </blockquote>
 
         <blockquote class="testimonial-card fade-up" style="transition-delay: 0.2s">
@@ -1389,90 +555,83 @@
 
         <blockquote class="testimonial-card fade-up" style="transition-delay: 0.3s">
           <div class="testimonial-card__stars">★★★★★</div>
-          <p>"Love this barbershop! No need to worry about who to pick — every barber does a great job. Even when I come without an appointment, they always find a way to fit me in."</p>
-          <cite>Jack Smith <span>· Local Guide</span></cite>
+          <p>"Love this barbershop! No need to worry about who to pick - every barber does a great job. Even when I come without an appointment, they always find a way to fit me in."</p>
+          <cite>Jack Smith <span data-i18n="rev.guide">· Local Guide</span></cite>
         </blockquote>
 
         <blockquote class="testimonial-card fade-up" style="transition-delay: 0.4s">
           <div class="testimonial-card__stars">★★★★★</div>
           <p>"Haircut so good I would gladly drive the 4 hours over to Top Hair Studio to get a trim again. It's also given me great confidence."</p>
-          <cite>WidowedSaturn <span>· Local Guide</span></cite>
+          <cite>WidowedSaturn <span data-i18n="rev.guide">· Local Guide</span></cite>
         </blockquote>
       </div>
     </div>
   </section>
 
-  <!-- ════════════════════════════════════════
-       CTA BANNER
-       ════════════════════════════════════════ -->
   <section class="cta-banner">
     <div class="container">
-      <h2>Ready for Your Best Look?</h2>
-      <p>Appointments recommended — call us to book your visit today.</p>
-      <a href="tel:+12064135978" class="btn btn--gold btn--lg">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-        Call (206) 413-5978
+      <h2 data-i18n="cta.title">Ready for Your Best Look?</h2>
+      <p data-i18n="cta.desc">Appointments recommended - call us to book your visit today.</p>
+      <a href="tel:+12064135978" class="btn btn--gold btn--lg" data-i18n="hero.btn.call">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg> Call (206) 413-5978
       </a>
     </div>
   </section>
 
-  <!-- ════════════════════════════════════════
-       INFO / LOCATION
-       ════════════════════════════════════════ -->
   <section id="info" class="info section-padding">
     <div class="container">
       <div class="fade-up" style="margin-bottom: 48px;">
-        <h2 class="section-title">Visit Us</h2>
+        <h2 class="section-title" data-i18n="sec.info.title">Visit Us</h2>
       </div>
 
       <div class="info__inner">
         <div class="fade-up">
           <div class="info__block">
-            <h3>Book an Appointment</h3>
+            <h3 data-i18n="info.book">Book an Appointment</h3>
             <a href="tel:+12064135978" class="info__phone-big">(206) 413-5978</a>
-            <p style="margin-top: 8px; color: var(--color-gray); font-size: 0.9rem;">Appointments recommended. Walk-ins always welcome.</p>
+            <p style="margin-top: 8px; color: var(--color-gray); font-size: 0.9rem;" data-i18n="info.bookDesc">Appointments recommended. Walk-ins always welcome.</p>
           </div>
 
           <div class="info__block">
-            <h3>Hours</h3>
+            <h3 data-i18n="info.hrs">Hours</h3>
             <table class="info__hours-table">
-              <tr><td>Monday</td><td>11:00 AM – 7:00 PM</td></tr>
-              <tr><td>Tuesday</td><td>11:00 AM – 7:00 PM</td></tr>
-              <tr><td>Wednesday</td><td>11:00 AM – 7:00 PM</td></tr>
-              <tr><td>Thursday</td><td>11:00 AM – 7:00 PM</td></tr>
-              <tr><td>Friday</td><td>11:00 AM – 7:00 PM</td></tr>
-              <tr><td>Saturday</td><td>11:00 AM – 7:00 PM</td></tr>
-              <tr><td>Sunday</td><td>11:00 AM – 7:00 PM</td></tr>
+              <tr><td data-i18n="info.mon">Monday</td><td>11:00 AM - 7:00 PM</td></tr>
+              <tr><td data-i18n="info.tue">Tuesday</td><td>11:00 AM - 7:00 PM</td></tr>
+              <tr><td data-i18n="info.wed">Wednesday</td><td>11:00 AM - 7:00 PM</td></tr>
+              <tr><td data-i18n="info.thu">Thursday</td><td>11:00 AM - 7:00 PM</td></tr>
+              <tr><td data-i18n="info.fri">Friday</td><td>11:00 AM - 7:00 PM</td></tr>
+              <tr><td data-i18n="info.sat">Saturday</td><td>11:00 AM - 7:00 PM</td></tr>
+              <tr><td data-i18n="info.sun">Sunday</td><td>11:00 AM - 7:00 PM</td></tr>
             </table>
           </div>
 
           <div class="info__block">
-            <h3>Location</h3>
+            <h3 data-i18n="info.loc">Location</h3>
             <address>
               4723 University Way NE<br>
               Seattle, WA 98105
             </address>
-            <p style="margin-top: 6px;">On "The Ave" — heart of the U-District, steps from UW campus</p>
+            <p style="margin-top: 6px;" data-i18n="info.locDesc">On "The Ave" - heart of the U-District, steps from UW campus</p>
           </div>
 
           <div class="info__block">
-            <h3>Good to Know</h3>
+            <h3 data-i18n="info.good">Good to Know</h3>
             <ul>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
-                Credit cards, debit, Apple Pay &amp; Google Pay
+                <span data-i18n="info.g1">Credit cards, debit, Apple Pay & Google Pay</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/></svg>
-                Wheelchair accessible entrance &amp; restroom
+                <span data-i18n="info.g2">Wheelchair accessible entrance & restroom</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                Free street parking &amp; nearby garages
+                <span data-i18n="info.g3">Street parking & nearby garages</span>
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
-                Complimentary beverages
+                <span data-i18n="info.g4">Complimentary beverages</span>
               </li>
             </ul>
           </div>
@@ -1482,7 +641,7 @@
           <div class="info__map-wrapper">
             <iframe
               title="Top Hair Studio location on Google Maps"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2687.1!2d-122.3155!3d47.6632!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDfCsDM5JzQ3LjUiTiAxMjLCsDE4JzU2LjciVw!5e0!3m2!1sen!2sus!4v1"
+              src="https://maps.google.com/maps?q=4723+University+Way+NE,+Seattle,+WA+98105&t=&z=16&ie=UTF8&iwloc=&output=embed"
               width="100%"
               height="400"
               style="border:0;"
@@ -1496,50 +655,208 @@
     </div>
   </section>
 
-  <!-- ════════════════════════════════════════
-       FOOTER
-       ════════════════════════════════════════ -->
   <footer class="footer">
     <div class="container footer__inner">
       <div class="footer__brand">
         <p>Top Hair Studio <span lang="zh">東田造型</span></p>
-        <p>Seattle's U-District Hair Salon</p>
+        <p data-i18n="ft.desc">Seattle's U-District Hair Salon</p>
       </div>
 
       <div class="footer__links">
-        <h4>Quick Links</h4>
+        <h4 data-i18n="ft.links">Quick Links</h4>
         <ul>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#about">About Us</a></li>
-          <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#testimonials">Reviews</a></li>
-          <li><a href="#info">Visit</a></li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#about" data-i18n="nav.about">About Us</a></li>
+          <li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li>
+          <li><a href="#testimonials" data-i18n="nav.reviews">Reviews</a></li>
+          <li><a href="#info" data-i18n="nav.visit">Visit</a></li>
         </ul>
       </div>
 
       <div class="footer__contact">
-        <h4>Contact</h4>
+        <h4 data-i18n="ft.contact">Contact</h4>
         <p><a href="tel:+12064135978">(206) 413-5978</a></p>
         <address>
           4723 University Way NE<br>
           Seattle, WA 98105
         </address>
-        <p style="margin-top: 12px;">Open daily 11 AM – 7 PM</p>
+        <p style="margin-top: 12px;" data-i18n="ft.open">Open daily 11 AM - 7 PM</p>
       </div>
     </div>
 
     <div class="footer__bottom">
       <div class="container">
-        <p>&copy; 2026 Top Hair Studio <span lang="zh">東田造型</span>. All rights reserved.</p>
+        <p data-i18n="ft.rights">© 2026 Top Hair Studio 東田造型. All rights reserved.</p>
       </div>
     </div>
   </footer>
 
-  <!-- ════════════════════════════════════════
-       JAVASCRIPT
-       ════════════════════════════════════════ -->
   <script>
-    // ── Scroll Animations ──────────────────────
+    // Translation Dictionary
+    const translations = {
+      en: {
+        "nav.services": "Services", "nav.about": "About", "nav.gallery": "Gallery", "nav.reviews": "Reviews", "nav.visit": "Visit",
+        "nav.call": "Call (206) 413-5978", "nav.callNow": "Call Now",
+        "hero.rating": "★ 4.2 Rating - 217 Reviews",
+        "hero.title": "Top Hair Studio<br><span lang='zh'>東田造型</span>",
+        "hero.tagline": "Seattle's U-District destination for precision cuts, expert color, and signature Asian hairstyling.",
+        "hero.btn.call": "<svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z'/></svg> Call (206) 413-5978",
+        "hero.btn.services": "View Services",
+        "hero.walkin": "Walk-ins welcome - Open daily 11 AM - 7 PM",
+        "sec.services.title": "Our Services", "sec.services.subtitle": "Expert styling for every look - tailored to you",
+        
+        "srv.cut.title": "Haircut",
+        "srv.cut.desc": "Precision cuts for short ($55), medium ($60), and long hair ($69). Includes wash and blow-dry.",
+        "srv.perm.title": "Perms",
+        "srv.perm.desc": "Styling perm ($150-$220) and premium ceramic perms ($280+). Natural-looking waves with lasting volume.",
+        "srv.color.title": "Color & Highlights",
+        "srv.color.desc": "Full color ($150-$220+), highlights ($280-$360+), bleaching ($75-$100), and root touch-ups ($100).",
+        "srv.straight.title": "Straightening",
+        "srv.straight.desc": "Crystal ionic straightening ($150-$350+) and permanent straight smoothing ($180-$260) for sleek results.",
+        "srv.treat.title": "Treatments & Scalp Care",
+        "srv.treat.desc": "Brazil oil treatments ($259+), deep hydration hair spas ($69-$99), and purifying scalp care ($69).",
+        "srv.ext.title": "Extensions",
+        "srv.ext.desc": "Premium 6D feather hair extensions for seamless, natural-looking length and volume.",
+        "srv.note": "Hair length guide: Short (above shoulder), Medium (shoulder length), Long (past shoulder). Thicker hair or extra length (20cm past shoulder) adds an additional 20% to base pricing.",
+        "srv.btn": "<svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z'/></svg> Book by Phone",
+        
+        "sec.about.title": "About Top Hair Studio",
+        "abt.p1": "Nestled on \"The Ave\" in Seattle's University District, Top Hair Studio has been the go-to salon for students, professionals, and anyone who values truly skilled hairstyling. Our name blends English and Chinese, reflecting the bilingual, multicultural spirit of our team and clientele.",
+        "abt.p2": "Our stylists (especially Jay and the owner) are renowned for their expertise in Asian and Korean hairstyles, from precision fades and two-block cuts to creative color work and elegant perms. We bring techniques inspired by Seoul and Tokyo to the heart of the UW campus community.",
+        "abt.p3": "Whether you've been coming for six years or it's your very first visit, every appointment at Top Hair Studio feels like coming home. We listen, we understand, and we deliver results that leave you feeling confident.",
+        "abt.li1": "Specialists in Asian & Korean hairstyles", "abt.li2": "Steps from UW campus on University Way", "abt.li3": "Experienced team led by Jay & the owner", "abt.li4": "Walk-ins always welcome", "abt.li5": "Complimentary beverages while you wait",
+        "sec.gal.title": "Our Work", "sec.gal.subtitle": "From the chair to the street",
+        "gal.1": "Precision Cut", "gal.2": "Color Work", "gal.3": "Korean Style", "gal.4": "Perm Results", "gal.5": "Salon Interior", "gal.6": "Showcase",
+        "sec.rev.title": "What Our Clients Say", "sec.rev.subtitle": "Real reviews from real people", "rev.guide": "· Local Guide",
+        "cta.title": "Ready for Your Best Look?", "cta.desc": "Appointments recommended - call us to book your visit today.",
+        "sec.info.title": "Visit Us", "info.book": "Book an Appointment", "info.bookDesc": "Appointments recommended. Walk-ins always welcome.",
+        "info.hrs": "Hours", "info.mon": "Monday", "info.tue": "Tuesday", "info.wed": "Wednesday", "info.thu": "Thursday", "info.fri": "Friday", "info.sat": "Saturday", "info.sun": "Sunday",
+        "info.loc": "Location", "info.locDesc": "On \"The Ave\" - heart of the U-District, steps from UW campus",
+        "info.good": "Good to Know", "info.g1": "Credit cards, debit, Apple Pay & Google Pay", "info.g2": "Wheelchair accessible entrance & restroom", "info.g3": "Street parking & nearby garages", "info.g4": "Complimentary beverages",
+        "ft.desc": "Seattle's U-District Hair Salon", "ft.links": "Quick Links", "ft.contact": "Contact", "ft.open": "Open daily 11 AM - 7 PM", "ft.rights": "© 2026 Top Hair Studio 東田造型. All rights reserved."
+      },
+      zh: {
+        "nav.services": "服务项目", "nav.about": "关于我们", "nav.gallery": "作品集", "nav.reviews": "客户评价", "nav.visit": "访问我们",
+        "nav.call": "致电 (206) 413-5978", "nav.callNow": "立即致电",
+        "hero.rating": "★ 4.2 评分 - 217 条评价",
+        "hero.title": "Top Hair Studio<br><span lang='zh'>東田造型</span>",
+        "hero.tagline": "西雅图大学区首选：精准剪发、专业染发与标志性亚洲造型。",
+        "hero.btn.call": "<svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z'/></svg> 致电 (206) 413-5978",
+        "hero.btn.services": "查看服务",
+        "hero.walkin": "欢迎随时进店 - 每天上午 11 点至晚上 7 点营业",
+        "sec.services.title": "我们的服务", "sec.services.subtitle": "为每个造型提供专业设计 - 为您量身定制",
+        
+        "srv.cut.title": "洗剪吹",
+        "srv.cut.desc": "短发 ($55)、中发 ($60) 和长发 ($69) 的精准剪发。包含洗发和吹干。",
+        "srv.perm.title": "造型烫 / 陶瓷烫",
+        "srv.perm.desc": "造型烫 ($150-$220) 与高级陶瓷烫 ($280起)。打造持久丰盈的自然波浪。",
+        "srv.color.title": "染颜色 / 画染",
+        "srv.color.desc": "全染 ($150-$220起)、挑染/画染 ($280-$360起)、漂发 ($75-$100) 以及补根 ($100)。",
+        "srv.straight.title": "拉直 / 丝滑柔顺",
+        "srv.straight.desc": "水晶离子拉直 ($150-$350起) 与永久丝滑柔顺 ($180-$260)，打造顺滑效果。",
+        "srv.treat.title": "护理 / 焗油",
+        "srv.treat.desc": "巴西焗油 ($259起)、深层补水水疗 ($69-$99) 与头皮消炎清洁护理 ($69)。",
+        "srv.ext.title": "6D羽毛接发",
+        "srv.ext.desc": "高级 6D 羽毛接发，打造无痕、自然的长度与丰盈度。",
+        "srv.note": "头发长度指南：短发（肩上）、中发（齐肩）、长发（过肩）。发量较厚或特长发（过肩20厘米）需在基础价格上加收20%。",
+        "srv.btn": "<svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z'/></svg> 电话预约",
+        
+        "sec.about.title": "关于东田造型",
+        "abt.p1": "东田造型坐落于西雅图大学区的“The Ave”，一直是学生、专业人士及注重高超发型技艺者的首选沙龙。我们的名字体现了我们团队和客户的双语及多元文化精神。",
+        "abt.p2": "我们的造型师（特别是 Jay 和店主）以精湛的亚洲及韩式发型技艺闻名，从精准的剪发到创意染发和优雅烫发。我们将源自首尔和东京的技艺带到了华大社区的中心。",
+        "abt.p3": "无论您是老客还是新客，每次来到这里都感觉宾至如归。我们倾听、理解，并用让您充满自信的造型来回馈。",
+        "abt.li1": "亚洲及韩式发型专家", "abt.li2": "紧邻华盛顿大学校园", "abt.li3": "由 Jay 和店主带领的资深团队", "abt.li4": "随时欢迎直接进店", "abt.li5": "等候时提供免费饮品",
+        "sec.gal.title": "我们的作品", "sec.gal.subtitle": "从沙龙椅到街头的风采",
+        "gal.1": "精准剪发", "gal.2": "染发作品", "gal.3": "韩式造型", "gal.4": "烫发效果", "gal.5": "沙龙氛围", "gal.6": "成果展示",
+        "sec.rev.title": "客户评价", "sec.rev.subtitle": "来自真实客户的真实体验", "rev.guide": "· 本地向导",
+        "cta.title": "准备好迎接您最美的造型了吗？", "cta.desc": "建议提前预约 - 立即致电我们安排您的时间。",
+        "sec.info.title": "访问我们", "info.book": "预约服务", "info.bookDesc": "建议预约。随时欢迎直接进店。",
+        "info.hrs": "营业时间", "info.mon": "星期一", "info.tue": "星期二", "info.wed": "星期三", "info.thu": "星期四", "info.fri": "星期五", "info.sat": "星期六", "info.sun": "星期日",
+        "info.loc": "地址", "info.locDesc": "位于“The Ave” - 大学区中心，紧邻华大校园",
+        "info.good": "温馨提示", "info.g1": "接受信用卡、借记卡、Apple Pay 与 Google Pay", "info.g2": "无障碍入口与洗手间", "info.g3": "街边停车与附近车库", "info.g4": "提供免费饮品",
+        "ft.desc": "西雅图大学区美发沙龙", "ft.links": "快速链接", "ft.contact": "联系方式", "ft.open": "每天上午 11 点至晚上 7 点营业", "ft.rights": "© 2026 Top Hair Studio 東田造型。保留所有权利。"
+      },
+      ko: {
+        "nav.services": "서비스", "nav.about": "소개", "nav.gallery": "갤러리", "nav.reviews": "리뷰", "nav.visit": "오시는 길",
+        "nav.call": "전화 (206) 413-5978", "nav.callNow": "지금 전화하기",
+        "hero.rating": "★ 4.2 평점 - 217개 리뷰",
+        "hero.title": "Top Hair Studio<br><span lang='zh'>東田造型</span>",
+        "hero.tagline": "정교한 커트, 전문적인 염색, 아시안 헤어스타일링을 위한 시애틀 U-District의 명소.",
+        "hero.btn.call": "<svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z'/></svg> 전화 (206) 413-5978",
+        "hero.btn.services": "서비스 보기",
+        "hero.walkin": "예약 없이 방문 환영 - 매일 오전 11시 - 오후 7시 영업",
+        "sec.services.title": "우리의 서비스", "sec.services.subtitle": "모든 룩을 위한 전문적인 스타일링 - 고객 맞춤형",
+        
+        "srv.cut.title": "커트",
+        "srv.cut.desc": "숏 ($55), 미디엄 ($60), 롱 헤어 ($69)를 위한 정교한 커트. 샴푸 및 블로우 드라이 포함.",
+        "srv.perm.title": "펌",
+        "srv.perm.desc": "스타일링 펌 ($150-$220) 및 프리미엄 세라믹 펌 ($280+). 볼륨감 있고 자연스러운 웨이브.",
+        "srv.color.title": "염색 및 하이라이트",
+        "srv.color.desc": "전체 염색 ($150-$220+), 하이라이트 ($280-$360+), 탈색 ($75-$100), 뿌리 염색 ($100).",
+        "srv.straight.title": "매직 / 스트레이트",
+        "srv.straight.desc": "크리스탈 이온 스트레이트 ($150-$350+) 및 영구 매직 스무딩 ($180-$260)으로 매끄러운 결과.",
+        "srv.treat.title": "클리닉 및 두피 케어",
+        "srv.treat.desc": "브라질리언 오일 트리트먼트 ($259+), 딥 하이드레이션 헤어 스파 ($69-$99), 두피 정화 케어 ($69).",
+        "srv.ext.title": "붙임머리",
+        "srv.ext.desc": "자연스러운 길이와 볼륨감을 위한 프리미엄 6D 깃털 붙임머리.",
+        "srv.note": "머리 길이 안내: 숏 (어깨 위), 미디엄 (어깨선), 롱 (어깨 아래). 숱이 많거나 기장이 긴 경우 (어깨 기준 20cm 이상) 기본 요금에 20%가 추가됩니다.",
+        "srv.btn": "<svg width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z'/></svg> 전화로 예약하기",
+        
+        "sec.about.title": "Top Hair Studio 소개",
+        "abt.p1": "시애틀 U-District의 \"The Ave\"에 자리 잡은 Top Hair Studio는 진정한 헤어스타일링 기술을 가치 있게 여기는 분들이 즐겨 찾는 미용실입니다. 저희의 이름은 이중 언어 및 다문화 정신을 반영합니다.",
+        "abt.p2": "저희 스타일리스트들(특히 제이와 원장님)은 정교한 커트부터 창조적인 염색, 우아한 펌에 이르기까지 아시안 및 한국 스타일 헤어에 대한 전문성으로 잘 알려져 있습니다. 서울에서 영감을 받은 기술을 선보입니다.",
+        "abt.p3": "단골 고객이든 처음 방문하시는 분이든, Top Hair Studio에서의 예약은 마치 집에 온 것처럼 편안합니다. 저희는 고객의 말에 귀 기울이고 자신감을 드리는 결과를 제공합니다.",
+        "abt.li1": "아시안 & 한국 헤어스타일 전문가", "abt.li2": "워싱턴 대학교 캠퍼스 인근", "abt.li3": "제이와 원장님이 이끄는 숙련된 팀", "abt.li4": "예약 없이 방문 언제나 환영", "abt.li5": "대기 중 무료 음료 제공",
+        "sec.gal.title": "갤러리", "sec.gal.subtitle": "미용실 의자에서 거리로",
+        "gal.1": "정교한 커트", "gal.2": "염색", "gal.3": "한국 스타일", "gal.4": "펌 결과", "gal.5": "스튜디오 분위기", "gal.6": "쇼케이스",
+        "sec.rev.title": "고객 리뷰", "sec.rev.subtitle": "실제 고객들의 생생한 리뷰", "rev.guide": "· 지역 가이드",
+        "cta.title": "최고의 스타일을 만날 준비가 되셨나요?", "cta.desc": "예약을 권장합니다 - 오늘 방문을 위해 전화로 예약해 주세요.",
+        "sec.info.title": "오시는 길", "info.book": "예약하기", "info.bookDesc": "예약을 권장합니다. 예약 없이 방문하셔도 항상 환영합니다.",
+        "info.hrs": "영업시간", "info.mon": "월요일", "info.tue": "화요일", "info.wed": "수요일", "info.thu": "목요일", "info.fri": "금요일", "info.sat": "토요일", "info.sun": "일요일",
+        "info.loc": "위치", "info.locDesc": "\"The Ave\" 위치 - U-District의 중심, UW 캠퍼스에서 가까운 거리",
+        "info.good": "참고 사항", "info.g1": "신용카드, 체크카드, Apple Pay 및 Google Pay", "info.g2": "휠체어 접근 가능 출입구 및 화장실", "info.g3": "노상 주차 및 인근 주차장", "info.g4": "무료 음료 제공",
+        "ft.desc": "시애틀 U-District 미용실", "ft.links": "퀵 링크", "ft.contact": "연락처", "ft.open": "매일 오전 11시 - 오후 7시 영업", "ft.rights": "© 2026 Top Hair Studio 東田造型. 모든 권리 보유."
+      }
+    };
+
+    // Update Language Function
+    function updateLanguage(lang) {
+      document.documentElement.lang = lang;
+      
+      // Update DOM elements with data-i18n
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang] && translations[lang][key]) {
+          el.innerHTML = translations[lang][key];
+        }
+      });
+
+      // Update button active states
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        if (btn.getAttribute('data-lang') === lang) {
+          btn.classList.add('is-active');
+        } else {
+          btn.classList.remove('is-active');
+        }
+      });
+
+      // Save to localStorage
+      localStorage.setItem('topHairLang', lang);
+    }
+
+    // Initialize on Load
+    const savedLang = localStorage.getItem('topHairLang') || 'en';
+    updateLanguage(savedLang);
+
+    // Listen to Button Clicks
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const selectedLang = e.target.getAttribute('data-lang');
+        updateLanguage(selectedLang);
+      });
+    });
+
+    // Scroll Animations
     const scrollObserver = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -1551,10 +868,9 @@
       threshold: 0.1,
       rootMargin: '0px 0px -40px 0px'
     });
-
     document.querySelectorAll('.fade-up').forEach(el => scrollObserver.observe(el));
 
-    // ── Mobile Navigation Toggle ───────────────
+    // Mobile Navigation Toggle
     const navToggle = document.querySelector('.nav__toggle');
     const navMenu = document.querySelector('.nav__menu');
 
@@ -1565,7 +881,6 @@
       document.body.classList.toggle('nav-open');
     });
 
-    // Close mobile menu when a link is clicked
     navMenu.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', () => {
         navToggle.setAttribute('aria-expanded', 'false');
@@ -1574,13 +889,13 @@
       });
     });
 
-    // ── Nav Scroll Shadow ──────────────────────
+    // Nav Scroll Shadow
     const nav = document.querySelector('.nav');
     window.addEventListener('scroll', () => {
       nav.classList.toggle('is-scrolled', window.scrollY > 10);
     }, { passive: true });
 
-    // ── Active Nav Link Highlighting ───────────
+    // Active Nav Link Highlighting
     const sections = document.querySelectorAll('section[id]');
     const navLinks = document.querySelectorAll('.nav__menu a[href^="#"]');
 
